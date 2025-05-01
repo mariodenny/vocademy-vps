@@ -1,6 +1,6 @@
-                                                                                                                                                                           
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,18 +15,18 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #EFF5F6;
         }
-        
+
         .navbar {
             background-color: #EFF5F6;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
             padding: 10px 0;
         }
-        
+
         .navbar-brand img {
             height: 80px;
             width: 120px;
         }
-        
+
         .login-btn {
             background-color: #F88D19;
             color: white;
@@ -35,12 +35,12 @@
             font-weight: 600;
             border: none;
         }
-        
+
         .login-btn:hover {
             background-color: orange;
             color: #EFF5F6;
         }
-        
+
         .hero-section {
             background: linear-gradient(rgba(3, 43, 78, 0.7), rgba(3, 43, 78, 0.7)),
                 url('{{ asset('images/bg1.png') }}') center/cover no-repeat;
@@ -48,23 +48,24 @@
             padding: 100px 0;
             position: relative;
         }
+
         .hero-content {
             padding: 50px 20px;
         }
-        
+
         .hero-title {
             font-size: 2.8rem;
             font-weight: 700;
             margin-bottom: 20px;
         }
-        
+
         .hashtag {
             color: #F88D19;
             font-size: 1.5rem;
             font-weight: 600;
             margin-bottom: 30px;
         }
-        
+
         .action-btn {
             background-color: #F88D19;
             color: #EFF5F6;
@@ -76,24 +77,24 @@
             font-weight: 600;
             transition: all 0.3s;
         }
-        
+
         .action-btn:hover {
             background-color: #F07800;
             transform: translateY(-3px);
         }
-        
+
         .info-section {
             background-color: #003366;
             color: #EFF5F6;
             padding: 50px 0;
             text-align: center;
         }
-        
+
         .info-title {
             font-size: 2rem;
             margin-bottom: 30px;
         }
-        
+
         .dark-mode-toggle {
             background-color: #f8f9fa;
             border-radius: 20px;
@@ -103,35 +104,39 @@
             align-items: center;
             justify-content: space-between;
         }
-        
+
         .dark-mode-toggle i {
             color: #003366;
             margin: 0 5px;
         }
-        
+
         @media (max-width: 768px) {
             .hero-title {
                 font-size: 2rem;
             }
+
             .hashtag {
                 font-size: 1.2rem;
             }
         }
     </style>
 </head>
+
 <body>
     <nav class="navbar navbar-expand-lg navbar-light">
         <div class="container">
             <a class="navbar-brand" href="#">
                 <img src="{{ asset('images/logo.png') }}" class="me-2" alt="Vocademy Logo" class="img-fluid">
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav me-auto">
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle fw-bold" style="color: #003366;" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <a class="nav-link dropdown-toggle fw-bold" style="color: #003366;" href="#"
+                            id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             Products
                         </a>
                         <ul class="dropdown-menu" aria-labelledby="productsDropdown">
@@ -148,11 +153,11 @@
                     </li>
                 </ul>
                 <div class="d-flex align-items-center">
-                    <div class="dark-mode-toggle me-3">
+                    <a href="#" class="dark-mode-toggle me-3">
                         <i class="fas fa-sun"></i>
                         <i class="fas fa-moon"></i>
-                    </div>
-                    <button class="login-btn">Masuk/Daftar</button>
+                    </a>
+                    <a href="/login" class="login-btn">Masuk/Daftar</a>
                 </div>
             </div>
         </div>
@@ -178,329 +183,347 @@
         </div>
     </section>
 
-   <!-- Info Section -->
-   <section class="info-section">
-    <div class="container">
-        <h2 class="info-title">Ada Apa di <span style="color: #FF9933;">Vocademy</span> ?</h2>
-        
-        <div class="carousel-container mt-5">
-            <div class="carousel-content bg-light rounded-4 p-5 text-center mx-auto" style="max-width: 1000px;">
-                <h3 class="text-center mb-4">Daftarkan Dirimu di Vocademy - Program telah dibuka</h3>
-                
-                <div class="d-flex justify-content-center flex-wrap gap-3 mb-5">
-                    <button class="action-btn">Bootcamp Vokasi</button>
-                    <button class="action-btn">Vocation Bootcamp Mentor</button>
-                    <button class="action-btn">Teaching and mentoring</button>
+    <!-- Info Section -->
+    <section class="info-section">
+        <div class="container">
+            <h2 class="info-title">Ada Apa di <span style="color: #FF9933;">Vocademy</span> ?</h2>
+
+            <div class="carousel-container mt-5">
+                <div class="carousel-content bg-light rounded-4 p-5 text-center mx-auto" style="max-width: 1000px;">
+                    <h3 class="text-center mb-4">Daftarkan Dirimu di Vocademy - Program telah dibuka</h3>
+
+                    <div class="d-flex justify-content-center flex-wrap gap-3 mb-5">
+                        <button class="action-btn">Bootcamp Vokasi</button>
+                        <button class="action-btn">Vocation Bootcamp Mentor</button>
+                        <button class="action-btn">Teaching and mentoring</button>
+                    </div>
+                </div>
+
+                <div class="carousel-controls d-flex justify-content-center mt-4 gap-3">
+                    <button class="carousel-btn rounded-circle bg-transparent text-white border border-white"
+                        style="width: 50px; height: 50px;">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn rounded-circle bg-transparent text-white border border-white"
+                        style="width: 50px; height: 50px;">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
                 </div>
             </div>
-            
-            <div class="carousel-controls d-flex justify-content-center mt-4 gap-3">
-                <button class="carousel-btn rounded-circle bg-transparent text-white border border-white" style="width: 50px; height: 50px;">
-                    <i class="fas fa-chevron-left"></i>
+        </div>
+    </section>
+
+    <!-- Teaching and Mentoring Section -->
+    <section class="teaching-section py-5" style="background-color: #003366; color: white;">
+        <div class="container text-center">
+            <h4 class="mb-3">Vocademy Learning System</h4>
+            <h2 class="display-4 fw-bold mb-5">TEACHING AND MENTORING</h2>
+
+            <div class="mb-5">
+                <button class="btn btn-outline-warning rounded-pill px-4 py-2 fw-bold">
+                    What will you get<i class="fas fa-lightbulb ms-2"></i>?
                 </button>
-                <button class="carousel-btn rounded-circle bg-transparent text-white border border-white" style="width: 50px; height: 50px;">
-                    <i class="fas fa-chevron-right"></i>
+            </div>
+
+            <div class="row mt-5 g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <img src="/api/placeholder/220/150" alt="Online Learning" class="img-fluid mb-3">
+                        <!-- Icon or illustration will go here -->
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <img src="/api/placeholder/220/150" alt="Mentoring" class="img-fluid mb-3">
+                        <!-- Icon or illustration will go here -->
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <img src="/api/placeholder/220/150" alt="System Development" class="img-fluid mb-3">
+                        <!-- Icon or illustration will go here -->
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <img src="/api/placeholder/220/150" alt="Team Collaboration" class="img-fluid mb-3">
+                        <!-- Icon or illustration will go here -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagination-dots mt-4 d-flex justify-content-center gap-2">
+                <button class="btn btn-sm p-0 m-0">
+                    <i class="fas fa-th-large text-primary"></i>
+                </button>
+                <button class="btn btn-sm p-0 m-0">
+                    <i class="fas fa-table text-white"></i>
+                </button>
+                <button class="btn btn-sm p-0 m-0">
+                    <i class="fas fa-columns text-white"></i>
+                </button>
+                <button class="btn btn-sm p-0 m-0">
+                    <i class="fas fa-th text-white"></i>
+                </button>
+                <button class="btn btn-sm p-0 m-0">
+                    <i class="fas fa-window-restore text-white"></i>
                 </button>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- Teaching and Mentoring Section -->
-<section class="teaching-section py-5" style="background-color: #003366; color: white;">
-    <div class="container text-center">
-        <h4 class="mb-3">Vocademy Learning System</h4>
-        <h2 class="display-4 fw-bold mb-5">TEACHING AND MENTORING</h2>
-        
-        <div class="mb-5">
-            <button class="btn btn-outline-warning rounded-pill px-4 py-2 fw-bold">
-                What will you get<i class="fas fa-lightbulb ms-2"></i>?
-            </button>
-        </div>
-        
-        <div class="row mt-5 g-4">
-            <div class="col-lg-3 col-md-6">
-                <div class="feature-card">
-                    <img src="/api/placeholder/220/150" alt="Online Learning" class="img-fluid mb-3">
-                    <!-- Icon or illustration will go here -->
-                </div>
-            </div>
-            <div class="col-lg-3 col-md-6">
-                <div class="feature-card">
-                    <img src="/api/placeholder/220/150" alt="Mentoring" class="img-fluid mb-3">
-                    <!-- Icon or illustration will go here -->
-                </div>
-            </div>
-            <div class="col-lg-3 col-md-6">
-                <div class="feature-card">
-                    <img src="/api/placeholder/220/150" alt="System Development" class="img-fluid mb-3">
-                    <!-- Icon or illustration will go here -->
-                </div>
-            </div>
-            <div class="col-lg-3 col-md-6">
-                <div class="feature-card">
-                    <img src="/api/placeholder/220/150" alt="Team Collaboration" class="img-fluid mb-3">
-                    <!-- Icon or illustration will go here -->
-                </div>
-            </div>
-        </div>
-        
-        <div class="pagination-dots mt-4 d-flex justify-content-center gap-2">
-            <button class="btn btn-sm p-0 m-0">
-                <i class="fas fa-th-large text-primary"></i>
-            </button>
-            <button class="btn btn-sm p-0 m-0">
-                <i class="fas fa-table text-white"></i>
-            </button>
-            <button class="btn btn-sm p-0 m-0">
-                <i class="fas fa-columns text-white"></i>
-            </button>
-            <button class="btn btn-sm p-0 m-0">
-                <i class="fas fa-th text-white"></i>
-            </button>
-            <button class="btn btn-sm p-0 m-0">
-                <i class="fas fa-window-restore text-white"></i>
-            </button>
-        </div>
-    </div>
-</section>
+    <!-- Community Benefits Section -->
+    <section class="community-benefits py-5" style="background-color: #003366; color: white;">
+        <div class="container text-center py-4">
+            <h2 class="display-5 fw-bold mb-5">Keuntungan bergabung dengan Vocademy Community</h2>
 
-<!-- Community Benefits Section -->
-<section class="community-benefits py-5" style="background-color: #003366; color: white;">
-    <div class="container text-center py-4">
-        <h2 class="display-5 fw-bold mb-5">Keuntungan bergabung dengan Vocademy Community</h2>
-        
-        <div class="row mt-5 g-4 justify-content-center">
-            <div class="col-md-4">
-                <div class="benefit-card text-center">
-                    <img src="/api/placeholder/180/120" alt="Internal Sharing" class="img-fluid mb-3">
-                    <h4 class="mb-3">Internal Sharing</h4>
-                    <p>Dapatkan tips dan wawasan langsung dari mahasiswa yang telah memiliki pengalaman profesional</p>
+            <div class="row mt-5 g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="benefit-card text-center">
+                        <img src="/api/placeholder/180/120" alt="Internal Sharing" class="img-fluid mb-3">
+                        <h4 class="mb-3">Internal Sharing</h4>
+                        <p>Dapatkan tips dan wawasan langsung dari mahasiswa yang telah memiliki pengalaman profesional
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="benefit-card text-center">
+                        <img src="/api/placeholder/180/120" alt="Freebies" class="img-fluid mb-3">
+                        <h4 class="mb-3">Freebies</h4>
+                        <p>Nikmati materi dan berbagai freebis untuk mendukung perjalananmu.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="benefit-card text-center">
+                        <img src="/api/placeholder/180/120" alt="Akses Request" class="img-fluid mb-3">
+                        <h4 class="mb-3">Akses Request</h4>
+                        <p>Kesempatan mengajukan kebutuhan secara langsung dan komunitas akan membantu mewujudkannya</p>
+                    </div>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="benefit-card text-center">
-                    <img src="/api/placeholder/180/120" alt="Freebies" class="img-fluid mb-3">
-                    <h4 class="mb-3">Freebies</h4>
-                    <p>Nikmati materi dan berbagai freebis untuk mendukung perjalananmu.</p>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="benefit-card text-center">
-                    <img src="/api/placeholder/180/120" alt="Akses Request" class="img-fluid mb-3">
-                    <h4 class="mb-3">Akses Request</h4>
-                    <p>Kesempatan mengajukan kebutuhan secara langsung dan komunitas akan membantu mewujudkannya</p>
-                </div>
-            </div>
-        </div>
-        
-        <div class="text-center mt-5">
-            <a href="#" class="btn btn-warning btn-lg rounded-pill px-5 py-3 fw-bold">Gabung Vocademy Community</a>
-        </div>
-    </div>
-</section>
 
-<!-- Features Section -->
-<section class="features-section py-5" style="background-color: #003366; color: white;">
-    <div class="container py-4">
-        <div class="row">
-            <div class="col-md-6">
-                <div class="d-flex flex-column gap-3">
-                    <div class="feature-card bg-warning p-3 rounded">
-                        <h5 class="fw-bold">Vocation focused learning</h5>
-                        <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para mahasiswa/i vokasi</p>
-                    </div>
-                    
-                    <div class="feature-card bg-warning p-3 rounded">
-                        <h5 class="fw-bold">Vocation focused learning</h5>
-                        <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para mahasiswa/i vokasi</p>
-                    </div>
-                    
-                    <div class="feature-card bg-warning p-3 rounded">
-                        <h5 class="fw-bold">Vocation focused learning</h5>
-                        <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para mahasiswa/i vokasi</p>
-                    </div>
-                    
-                    <div class="feature-card bg-warning p-3 rounded">
-                        <h5 class="fw-bold">Vocation focused learning</h5>
-                        <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para mahasiswa/i vokasi</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6">
-                <div class="bg-warning rounded" style="height: 300px;">
-                    <!-- Placeholder for image or content -->
-                </div>
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-warning btn-lg rounded-pill px-5 py-3 fw-bold">Gabung Vocademy
+                    Community</a>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- FAQ Section -->
-<section class="faq-section py-5" style="background-color: #003366; color: white;">
-    <div class="container py-4">
-        <div class="faq-badge d-inline-block bg-warning text-dark px-4 py-2 rounded-pill mb-3">
-            <h5 class="fw-bold mb-0">Faq</h5>
-        </div>
-        
-        <h3 class="mb-2">Pertanyaan yang sering diajukan</h3>
-        <p class="mb-5">Silahkan melihat pertanyaan selengkapnya pada <a href="#" class="text-warning text-decoration-none">dokumentasi</a> kami</p>
-        
-        <div class="row">
-            <div class="col-md-6">
-                <div class="accordion mb-4" id="accordionFaq1">
-                    <div class="accordion-item bg-transparent border-bottom border-light">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne">
-                                Apa itu Vocademy?
-                            </button>
-                        </h2>
-                        <div id="faqOne" class="accordion-collapse collapse" data-bs-parent="#accordionFaq1">
-                            <div class="accordion-body text-white">
-                                Informasi tentang Vocademy akan ditampilkan di sini.
-                            </div>
+    <!-- Features Section -->
+    <section class="features-section py-5" style="background-color: #003366; color: white;">
+        <div class="container py-4">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="d-flex flex-column gap-3">
+                        <div class="feature-card bg-warning p-3 rounded">
+                            <h5 class="fw-bold">Vocation focused learning</h5>
+                            <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para
+                                mahasiswa/i vokasi</p>
+                        </div>
+
+                        <div class="feature-card bg-warning p-3 rounded">
+                            <h5 class="fw-bold">Vocation focused learning</h5>
+                            <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para
+                                mahasiswa/i vokasi</p>
+                        </div>
+
+                        <div class="feature-card bg-warning p-3 rounded">
+                            <h5 class="fw-bold">Vocation focused learning</h5>
+                            <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para
+                                mahasiswa/i vokasi</p>
+                        </div>
+
+                        <div class="feature-card bg-warning p-3 rounded">
+                            <h5 class="fw-bold">Vocation focused learning</h5>
+                            <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para
+                                mahasiswa/i vokasi</p>
                         </div>
                     </div>
                 </div>
-                
-                <div class="accordion mb-4" id="accordionFaq2">
-                    <div class="accordion-item bg-transparent border-bottom border-light">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo">
-                                Apa saja produk kami?
-                            </button>
-                        </h2>
-                        <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFaq2">
-                            <div class="accordion-body text-white">
-                                Informasi tentang produk Vocademy akan ditampilkan di sini.
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="accordion mb-4" id="accordionFaq3">
-                    <div class="accordion-item bg-transparent border-bottom border-light">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree">
-                                Apa itu Vocademy Community?
-                            </button>
-                        </h2>
-                        <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#accordionFaq3">
-                            <div class="accordion-body text-white">
-                                Informasi tentang Vocademy Community akan ditampilkan di sini.
-                            </div>
-                        </div>
+                <div class="col-md-6">
+                    <div class="bg-warning rounded" style="height: 300px;">
+                        <!-- Placeholder for image or content -->
                     </div>
                 </div>
             </div>
-            
-            <div class="col-md-6">
-                <div class="accordion mb-4" id="accordionFaq4">
-                    <div class="accordion-item bg-transparent border-bottom border-light">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqFour">
-                                Apa itu Starter Mentoring Program?
-                            </button>
-                        </h2>
-                        <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#accordionFaq4">
-                            <div class="accordion-body text-white">
-                                Informasi tentang Starter Mentoring Program akan ditampilkan di sini.
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section py-5" style="background-color: #003366; color: white;">
+        <div class="container py-4">
+            <div class="faq-badge d-inline-block bg-warning text-dark px-4 py-2 rounded-pill mb-3">
+                <h5 class="fw-bold mb-0">Faq</h5>
+            </div>
+
+            <h3 class="mb-2">Pertanyaan yang sering diajukan</h3>
+            <p class="mb-5">Silahkan melihat pertanyaan selengkapnya pada <a href="#"
+                    class="text-warning text-decoration-none">dokumentasi</a> kami</p>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="accordion mb-4" id="accordionFaq1">
+                        <div class="accordion-item bg-transparent border-bottom border-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent text-white collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faqOne">
+                                    Apa itu Vocademy?
+                                </button>
+                            </h2>
+                            <div id="faqOne" class="accordion-collapse collapse" data-bs-parent="#accordionFaq1">
+                                <div class="accordion-body text-white">
+                                    Informasi tentang Vocademy akan ditampilkan di sini.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion mb-4" id="accordionFaq2">
+                        <div class="accordion-item bg-transparent border-bottom border-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent text-white collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faqTwo">
+                                    Apa saja produk kami?
+                                </button>
+                            </h2>
+                            <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFaq2">
+                                <div class="accordion-body text-white">
+                                    Informasi tentang produk Vocademy akan ditampilkan di sini.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion mb-4" id="accordionFaq3">
+                        <div class="accordion-item bg-transparent border-bottom border-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent text-white collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faqThree">
+                                    Apa itu Vocademy Community?
+                                </button>
+                            </h2>
+                            <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#accordionFaq3">
+                                <div class="accordion-body text-white">
+                                    Informasi tentang Vocademy Community akan ditampilkan di sini.
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                
-                <div class="accordion mb-4" id="accordionFaq5">
-                    <div class="accordion-item bg-transparent border-bottom border-light">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqFive">
-                                Siapa yang bisa bergabung di program kami?
-                            </button>
-                        </h2>
-                        <div id="faqFive" class="accordion-collapse collapse" data-bs-parent="#accordionFaq5">
-                            <div class="accordion-body text-white">
-                                Informasi tentang siapa yang bisa bergabung akan ditampilkan di sini.
+
+                <div class="col-md-6">
+                    <div class="accordion mb-4" id="accordionFaq4">
+                        <div class="accordion-item bg-transparent border-bottom border-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent text-white collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faqFour">
+                                    Apa itu Starter Mentoring Program?
+                                </button>
+                            </h2>
+                            <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#accordionFaq4">
+                                <div class="accordion-body text-white">
+                                    Informasi tentang Starter Mentoring Program akan ditampilkan di sini.
+                                </div>
                             </div>
                         </div>
                     </div>
-                </div>
-                
-                <div class="accordion mb-4" id="accordionFaq6">
-                    <div class="accordion-item bg-transparent border-bottom border-light">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button bg-transparent text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqSix">
-                                Bagaimana Cara Mendaftar?
-                            </button>
-                        </h2>
-                        <div id="faqSix" class="accordion-collapse collapse" data-bs-parent="#accordionFaq6">
-                            <div class="accordion-body text-white">
-                                Informasi tentang cara mendaftar akan ditampilkan di sini.
+
+                    <div class="accordion mb-4" id="accordionFaq5">
+                        <div class="accordion-item bg-transparent border-bottom border-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent text-white collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faqFive">
+                                    Siapa yang bisa bergabung di program kami?
+                                </button>
+                            </h2>
+                            <div id="faqFive" class="accordion-collapse collapse" data-bs-parent="#accordionFaq5">
+                                <div class="accordion-body text-white">
+                                    Informasi tentang siapa yang bisa bergabung akan ditampilkan di sini.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion mb-4" id="accordionFaq6">
+                        <div class="accordion-item bg-transparent border-bottom border-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent text-white collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faqSix">
+                                    Bagaimana Cara Mendaftar?
+                                </button>
+                            </h2>
+                            <div id="faqSix" class="accordion-collapse collapse" data-bs-parent="#accordionFaq6">
+                                <div class="accordion-body text-white">
+                                    Informasi tentang cara mendaftar akan ditampilkan di sini.
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- Connect Section -->
-<section class="connect-section py-5" style="background-color: #003366; color: white;">
-    <div class="container py-4 text-center">
-        <h2 class="mb-3">Tetap Terhubung dengan kami!</h2>
-        <p class="mb-5">Ikuti kami untuk penawaran terbaik, konten menarik dan kesempatan eksklusif</p>
-        
-        <div class="social-icons d-flex justify-content-center gap-3 mb-5">
-            <a href="#" class="social-icon bg-light rounded-circle" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
-                <i class="fab fa-facebook-f text-primary"></i>
-            </a>
-            <a href="#" class="social-icon bg-light rounded-circle" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
-                <i class="fab fa-twitter text-primary"></i>
-            </a>
-            <a href="#" class="social-icon bg-light rounded-circle" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
-                <i class="fab fa-instagram text-primary"></i>
-            </a>
-            <a href="#" class="social-icon bg-light rounded-circle" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
-                <i class="fab fa-linkedin-in text-primary"></i>
-            </a>
-            <a href="#" class="social-icon bg-light rounded-circle" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
-                <i class="fab fa-youtube text-primary"></i>
-            </a>
-        </div>
-        
-        <div class="row justify-content-center mb-4">
-            <div class="col-md-3 mb-3">
-                <div class="bg-light rounded" style="height: 80px;">
-                    <!-- Partner logo placeholder -->
-                </div>
-            </div>
-            <div class="col-md-3 mb-3">
-                <div class="bg-light rounded" style="height: 80px;">
-                    <!-- Partner logo placeholder -->
-                </div>
-            </div>
-            <div class="col-md-3 mb-3">
-                <div class="bg-light rounded" style="height: 80px;">
-                    <!-- Partner logo placeholder -->
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+    <!-- Connect Section -->
+    <section class="connect-section py-5" style="background-color: #003366; color: white;">
+        <div class="container py-4 text-center">
+            <h2 class="mb-3">Tetap Terhubung dengan kami!</h2>
+            <p class="mb-5">Ikuti kami untuk penawaran terbaik, konten menarik dan kesempatan eksklusif</p>
 
-<!-- Footer -->
-<footer class="py-4 bg-light">
-    <div class="container d-flex justify-content-between align-items-center">
-        <div class="footer-logo">
-            <img src="/api/placeholder/120/40" alt="Vocademy Logo" class="img-fluid">
+            <div class="social-icons d-flex justify-content-center gap-3 mb-5">
+                <a href="#" class="social-icon bg-light rounded-circle"
+                    style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
+                    <i class="fab fa-facebook-f text-primary"></i>
+                </a>
+                <a href="#" class="social-icon bg-light rounded-circle"
+                    style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
+                    <i class="fab fa-twitter text-primary"></i>
+                </a>
+                <a href="#" class="social-icon bg-light rounded-circle"
+                    style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
+                    <i class="fab fa-instagram text-primary"></i>
+                </a>
+                <a href="#" class="social-icon bg-light rounded-circle"
+                    style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
+                    <i class="fab fa-linkedin-in text-primary"></i>
+                </a>
+                <a href="#" class="social-icon bg-light rounded-circle"
+                    style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
+                    <i class="fab fa-youtube text-primary"></i>
+                </a>
+            </div>
+
+            <div class="row justify-content-center mb-4">
+                <div class="col-md-3 mb-3">
+                    <div class="bg-light rounded" style="height: 80px;">
+                        <!-- Partner logo placeholder -->
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="bg-light rounded" style="height: 80px;">
+                        <!-- Partner logo placeholder -->
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="bg-light rounded" style="height: 80px;">
+                        <!-- Partner logo placeholder -->
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="copyright">
-            &copy;2025 Vocademy
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 bg-light">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="footer-logo">
+                <img src="/api/placeholder/120/40" alt="Vocademy Logo" class="img-fluid">
+            </div>
+            <div class="copyright">
+                &copy;2025 Vocademy
+            </div>
         </div>
-    </div>
-</footer>
+    </footer>
 </body>
-</html>
 
-                                                        
-                                                    
+</html>

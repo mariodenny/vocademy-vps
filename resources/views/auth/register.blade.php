@@ -18,11 +18,11 @@
             <div class="col-md-6 d-flex flex-column justify-content-center align-items-center text-center p-5 bg-light">
                 <img src="{{ asset('images/vocademy.svg') }}" alt="Vocademy Logo" class="img-fluid mb-3"
                     style="max-width: 350px;">
-                <p class="text-primary fw-bold fs-5 mt-3">#TRANSFORMASIBERSAMAVOCADEMY</p>
+                <p class="text-primary fw-bold fs-5">#TRANSFORMASIBERSAMAVOCADEMY</p>
             </div>
 
             <!-- Bagian Kanan - Form Registrasi -->
-            <div class="col-md-6 bg-dark text-white d-flex flex-column justify-content-center p-5">
+            <div class="col-md-6 text-white d-flex flex-column justify-content-center p-5" style="background-color: #003366">
                 <div class="mx-auto" style="max-width: 450px;">
                     <h1 class="text-center mb-2 fw-bold">Buat Akun</h1>
                     <p class="text-center mb-5">Masukan informasi berikut ini untuk memulai membuat akun Vocademy!</p>

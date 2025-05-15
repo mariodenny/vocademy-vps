@@ -44,7 +44,7 @@
 
         .hero-section {
             background: linear-gradient(rgba(3, 43, 78, 0.7), rgba(3, 43, 78, 0.7)),
-                url('{{ asset('images/bg1.png') }}') center/cover no-repeat;
+                url('{{ asset('images/bgimg-ls.png') }}') center/cover no-repeat;
             color: #EFF5F6;
             padding: 100px 0;
             position: relative;

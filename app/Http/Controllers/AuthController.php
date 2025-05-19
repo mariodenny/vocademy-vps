@@ -13,4 +13,9 @@ class AuthController extends Controller
     {
         return view('auth.register');
     }
+
+    public function mentor()
+    {
+        return view('auth.mentor');
+    }
 }

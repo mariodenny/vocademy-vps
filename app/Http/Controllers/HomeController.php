@@ -29,4 +29,19 @@ class HomeController extends Controller
 
         return view('home/course_detail');
     }
+
+    public function shoppingCart()
+    {
+        return view('home.shopping_cart');
+    }
+
+    public function checkout()
+    {
+        return view('home.checkout');
+    }
+
+    public function buyedCourse()
+    {
+        return view('home.buyed_course');
+    }
 }

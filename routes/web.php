@@ -8,6 +8,7 @@ Route::get('/', function () {
 
 Route::get('/login', [App\Http\Controllers\AuthController::class, 'login']);
 Route::get('/register', [App\Http\Controllers\AuthController::class, 'register']);
+Route::get('/mentor-page', [App\Http\Controllers\AuthController::class, 'mentor'])->name('mentor-page');
 
 // TODO : Rubah jadi jika sudah login
 Route::middleware(['auth'])->group(function () {});
@@ -20,3 +21,7 @@ Route::get('/course-profile', [App\Http\Controllers\ProfileController::class, 'c
 Route::get('/review-profile', [App\Http\Controllers\ProfileController::class, 'reviewView'])->name('review-profile');
 Route::get('/about-profile', [App\Http\Controllers\ProfileController::class, 'aboutView'])->name('about-profile');
 Route::get('/message-profile', [App\Http\Controllers\ProfileController::class, 'messageView'])->name('message-profile');
+
+Route::get('/shopping-cart', [App\Http\Controllers\HomeController::class, 'shoppingCart'])->name('shopping-cart');
+Route::get('/checkout', [App\Http\Controllers\HomeController::class, 'checkout'])->name('checkout');
+Route::get('/buyed-course', [App\Http\Controllers\HomeController::class, 'buyedCourse'])->name('buyed-course');

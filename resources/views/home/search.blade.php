@@ -208,7 +208,6 @@
         </div>
     </main>
 
-
     <footer>
         @include('core.footer')
     </footer>

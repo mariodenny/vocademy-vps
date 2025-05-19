@@ -22,9 +22,9 @@
             <!-- Category and Search -->
             <div class="d-flex flex-grow-1 mx-3 align-items-center">
                 <a href="#" class="me-4 text-dark fw-semibold text-decoration-none">Categories</a>
-                <form class="d-flex flex-grow-1" role="search">
+                <form class="d-flex flex-grow-1" role="search" action="{{ route('search-result') }}" method="GET">
                     <div class="input-group">
-                        <input type="text" class="form-control rounded-start-pill" placeholder="Search course">
+                        <input type="text" name="query" class="form-control rounded-start-pill" placeholder="Search course">
                         <button class="btn btn-outline-secondary rounded-end-pill" type="submit">
                             <i class="bi bi-search"></i> {{-- Bootstrap Icon --}}
                         </button>

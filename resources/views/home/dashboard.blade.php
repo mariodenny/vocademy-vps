@@ -133,27 +133,27 @@
                 <div class="row align-items-center justify-content-center g-4">
                     <div class="col-4 col-md-2">
                         <img src="{{ asset('images/partners/wilmar.png') }}" alt="Wilmar" class="img-fluid"
-                            style="max-height: 40px;">
+                            style="max-height: 100px;">
                     </div>
                     <div class="col-4 col-md-2">
                         <img src="{{ asset('images/partners/bpom.png') }}" alt="BPOM" class="img-fluid"
-                            style="max-height: 40px;">
+                            style="max-height: 100px;">
                     </div>
                     <div class="col-4 col-md-2">
                         <img src="{{ asset('images/partners/mind_id.png') }}" alt="Mind ID" class="img-fluid"
-                            style="max-height: 40px;">
+                            style="max-height: 100px;">
                     </div>
                     <div class="col-4 col-md-2">
                         <img src="{{ asset('images/partners/unilever.png') }}" alt="Unilever" class="img-fluid"
-                            style="max-height: 40px;">
+                            style="max-height: 100px;">
                     </div>
                     <div class="col-4 col-md-2">
                         <img src="{{ asset('images/partners/pertamina.png') }}" alt="Pertamina" class="img-fluid"
-                            style="max-height: 40px;">
+                            style="max-height: 200px;">
                     </div>
                     <div class="col-4 col-md-2">
                         <img src="{{ asset('images/partners/ptpn.png') }}" alt="PTPN" class="img-fluid"
-                            style="max-height: 40px;">
+                            style="max-height: 100px;">
                     </div>
                     {{-- <div class="col-4 col-md-2">
                         <img src="{{ asset('images/partners/chaeron.png') }}" alt="PTPN" class="img-fluid"

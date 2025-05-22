@@ -229,26 +229,30 @@
             <div class="row mt-5 g-4">
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <img src="/api/placeholder/220/150" alt="Online Learning" class="img-fluid mb-3">
-                        <!-- Icon or illustration will go here -->
+                        <img src="{{ asset('images/coursevokasiupdate.png') }}" alt="Course vokasi terupdate" class="img-fluid mb-3">
+                        <h4>Course Vokasi terupdate</h4>
+                        <p>Course yang diberikan oleh mahasiswa vokasi untuk vokasi dan selalu update</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <img src="/api/placeholder/220/150" alt="Mentoring" class="img-fluid mb-3">
-                        <!-- Icon or illustration will go here -->
+                        <img src="{{ asset('images/komunitassupportive.png') }}" alt="Komunitas supportive" class="img-fluid mb-3">
+                        <h4>Komunitas Supportive</h4>
+                        <p>Takut tersesat? tenang komunitas kita supportive dan superaktif, kamu ga sendirian</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <img src="/api/placeholder/220/150" alt="System Development" class="img-fluid mb-3">
-                        <!-- Icon or illustration will go here -->
+                        <img src="{{ asset('images/darivokasiuntukvokasi.png') }}" alt="Dari vokasi untuk vokasi" class="img-fluid mb-2">
+                        <h4>Dari vokasi untuk vokasi</h4>
+                        <p><b>#VOCADEMY</b> dibuat dari hati oleh mahasiswa vokasi untuk vokasi</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <img src="/api/placeholder/220/150" alt="Team Collaboration" class="img-fluid mb-3">
-                        <!-- Icon or illustration will go here -->
+                        <img src="{{ asset('images/sharingideas.png') }}" alt="Team Collaboration" class="img-fluid mb-3">
+                         <h4>Sharing Ideas</h4>
+                        <p>Berbagi ide adalah hal yang kami jaga di komunitas <b>#VOCADEMY</b></p>
                     </div>
                 </div>
             </div>

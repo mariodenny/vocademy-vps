@@ -38,8 +38,7 @@
                                 </div>
                             </div>
                         </div>
-                        <h5 class="mb-4">{{ $user->name ?? 'John Doe' }}</h5>
-
+                       <h5 class="mb-4">{{ $user->profile->first_name . ' ' . $user->profile->last_name ?? 'John Doe' }}</h5>
                         <div class="list-group">
                             <a href="#"
                                 class="list-group-item list-group-item-action bg-warning text-white">Profile</a>

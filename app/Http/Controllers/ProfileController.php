@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
 
 class ProfileController extends Controller
 {
@@ -10,7 +11,9 @@ class ProfileController extends Controller
 
     public function editView()
     {
-        return view('profile.edit.index');
+        $user = Auth::user()->load('profile.role'); // eager load profile dan role
+        
+        return view('profile.edit.index', compact('user'));
     }
 
     public function courseView()
@@ -31,5 +34,11 @@ class ProfileController extends Controller
     public function messageView()
     {
         return view('profile.message.index');
+    }
+
+    public function profile()
+    {
+        $user = Auth::user()->with('profile');
+        dd($user);
     }
 }

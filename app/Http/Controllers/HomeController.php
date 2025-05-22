@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
 
 class HomeController extends Controller
 {
@@ -10,15 +11,18 @@ class HomeController extends Controller
 
     public function index()
     {
-        return view('home/dashboard');
+        $user = Auth::user()->load('profile.role'); // eager load profile dan role
+
+        return view('home.dashboard', compact('user'));
     }
+
 
     public function searchResult(Request $request)
     {
         $query = $request->input('query');
 
         // For now, just pass the search query to the view
-        return view('home/search', [
+        return view('home.search', [
             'query' => $query
         ]);
     }
@@ -27,7 +31,7 @@ class HomeController extends Controller
     {
         $query = $request->input('query');
 
-        return view('home/course_detail');
+        return view('home.course_detail');
     }
 
     public function shoppingCart()

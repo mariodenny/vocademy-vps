@@ -127,7 +127,7 @@
     <nav class="navbar navbar-expand-lg navbar-light">
         <div class="container">
             <a class="navbar-brand" href="#">
-                <img src="{{ asset('images/logo.png') }}" class="me-2" alt="Vocademy Logo" class="img-fluid">
+                <img src="{{ asset('images/newlogovoc.png') }}" class="me-2" alt="Vocademy Logo" class="img-fluid" style="height: 100px; width:100px;">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">

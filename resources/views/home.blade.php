@@ -44,7 +44,7 @@
 
         .hero-section {
             background: linear-gradient(rgba(3, 43, 78, 0.7), rgba(3, 43, 78, 0.7)),
-                url('{{ asset('images/bgimg-ls.png') }}') center/cover no-repeat;
+            url('{{ asset('images/bgimg-ls.png') }}') center/cover no-repeat;
             color: #EFF5F6;
             padding: 100px 0;
             position: relative;
@@ -120,6 +120,7 @@
                 font-size: 1.2rem;
             }
         }
+
     </style>
 </head>
 
@@ -127,7 +128,8 @@
     <nav class="navbar navbar-expand-lg navbar-light">
         <div class="container">
             <a class="navbar-brand" href="#">
-                <img src="{{ asset('images/newlogovoc.png') }}" class="me-2" alt="Vocademy Logo" class="img-fluid" style="height: 100px; width:100px;">
+                <img src="{{ asset('images/newlogovoc.png') }}" class="me-2" alt="Vocademy Logo" class="img-fluid"
+                    style="height: 100px; width:100px;">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -229,35 +231,39 @@
             <div class="row mt-5 g-4">
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <img src="{{ asset('images/coursevokasiupdate.png') }}" alt="Course vokasi terupdate" class="img-fluid mb-3">
+                        <img src="{{ asset('images/coursevokasiupdate.png') }}" alt="Course vokasi terupdate"
+                            class="img-fluid mb-3">
                         <h4>Course Vokasi terupdate</h4>
                         <p>Course yang diberikan oleh mahasiswa vokasi untuk vokasi dan selalu update</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <img src="{{ asset('images/komunitassupportive.png') }}" alt="Komunitas supportive" class="img-fluid mb-3">
+                        <img src="{{ asset('images/komunitassupportive.png') }}" alt="Komunitas supportive"
+                            class="img-fluid mb-3">
                         <h4>Komunitas Supportive</h4>
                         <p>Takut tersesat? tenang komunitas kita supportive dan superaktif, kamu ga sendirian</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <img src="{{ asset('images/darivokasiuntukvokasi.png') }}" alt="Dari vokasi untuk vokasi" class="img-fluid mb-2">
+                        <img src="{{ asset('images/darivokasiuntukvokasi.png') }}" alt="Dari vokasi untuk vokasi"
+                            class="img-fluid mb-2">
                         <h4>Dari vokasi untuk vokasi</h4>
                         <p><b>#VOCADEMY</b> dibuat dari hati oleh mahasiswa vokasi untuk vokasi</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <img src="{{ asset('images/sharingideas.png') }}" alt="Team Collaboration" class="img-fluid mb-3">
-                         <h4>Sharing Ideas</h4>
+                        <img src="{{ asset('images/sharingideas.png') }}" alt="Team Collaboration"
+                            class="img-fluid mb-3">
+                        <h4>Sharing Ideas</h4>
                         <p>Berbagi ide adalah hal yang kami jaga di komunitas <b>#VOCADEMY</b></p>
                     </div>
                 </div>
             </div>
 
-            <div class="pagination-dots mt-4 d-flex justify-content-center gap-2">
+            {{-- <div class="pagination-dots mt-4 d-flex justify-content-center gap-2">
                 <button class="btn btn-sm p-0 m-0">
                     <i class="fas fa-th-large text-primary"></i>
                 </button>
@@ -273,7 +279,7 @@
                 <button class="btn btn-sm p-0 m-0">
                     <i class="fas fa-window-restore text-white"></i>
                 </button>
-            </div>
+            </div> --}}
         </div>
     </section>
 
@@ -285,7 +291,8 @@
             <div class="row mt-5 g-4 justify-content-center">
                 <div class="col-md-4">
                     <div class="benefit-card text-center">
-                        <img src="/api/placeholder/180/120" alt="Internal Sharing" class="img-fluid mb-3">
+                        <img src="{{ asset('images/internal-sharing.png') }}" alt="Internal Sharing"
+                            class="img-fluid mb-3">
                         <h4 class="mb-3">Internal Sharing</h4>
                         <p>Dapatkan tips dan wawasan langsung dari mahasiswa yang telah memiliki pengalaman profesional
                         </p>
@@ -293,14 +300,15 @@
                 </div>
                 <div class="col-md-4">
                     <div class="benefit-card text-center">
-                        <img src="/api/placeholder/180/120" alt="Freebies" class="img-fluid mb-3">
+                        <img src="{{ asset('images/freebies.png') }}" alt="Freebies" class="img-fluid mb-3">
                         <h4 class="mb-3">Freebies</h4>
                         <p>Nikmati materi dan berbagai freebis untuk mendukung perjalananmu.</p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="benefit-card text-center">
-                        <img src="/api/placeholder/180/120" alt="Akses Request" class="img-fluid mb-3">
+                        <img src="{{ asset('images/komunitassupportive.png') }}" alt="Akses Request"
+                            class="img-fluid mb-3">
                         <h4 class="mb-3">Akses Request</h4>
                         <p>Kesempatan mengajukan kebutuhan secara langsung dan komunitas akan membantu mewujudkannya</p>
                     </div>
@@ -308,7 +316,8 @@
             </div>
 
             <div class="text-center mt-5">
-                <a href="#" class="btn btn-warning btn-lg rounded-pill px-5 py-3 fw-bold">Gabung Vocademy
+                <a href="#{{ route('register') }}"
+                    class="btn btn-warning btn-lg rounded-pill px-5 py-3 fw-bold text-white">Gabung Vocademy
                     Community</a>
             </div>
         </div>
@@ -318,7 +327,7 @@
     <section class="features-section py-5" style="background-color: #003366; color: white;">
         <div class="container py-4">
             <div class="row">
-                <div class="col-md-6">
+                <div class="col-md-5">
                     <div class="d-flex flex-column gap-3">
                         <div class="feature-card bg-warning p-3 rounded">
                             <h5 class="fw-bold">Vocation focused learning</h5>
@@ -345,11 +354,14 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6">
-                    <div class="bg-warning rounded" style="height: 300px;">
-                        <!-- Placeholder for image or content -->
+                <div class="col-md-7">
+                    <div class="ratio ratio-16x9 bg-warning rounded">
+                        <iframe src="https://www.youtube.com/embed/EQZSXFO-X8A?autoplay=1&mute=1&rel=0&modestbranding=1"
+                            title="YouTube video" allow="autoplay; encrypted-media" allowfullscreen>
+                        </iframe>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
@@ -358,7 +370,7 @@
     <section class="faq-section py-5" style="background-color: #003366; color: white;">
         <div class="container py-4">
             <div class="faq-badge d-inline-block bg-warning text-dark px-4 py-2 rounded-pill mb-3">
-                <h5 class="fw-bold mb-0">Faq</h5>
+                <h5 class="fw-bold mb-0 text-white">Faq</h5>
             </div>
 
             <h3 class="mb-2">Pertanyaan yang sering diajukan</h3>
@@ -519,10 +531,10 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-4 bg-light">
+    <footer class="py-4 bg-dark text-white" style="background-color:#003366 ">
         <div class="container d-flex justify-content-between align-items-center">
             <div class="footer-logo">
-                <img src="/api/placeholder/120/40" alt="Vocademy Logo" class="img-fluid">
+                <img src="{{ asset('images/newlogovoc.png') }}" alt="Vocademy Logo" class="img-fluid" style="max-width: 30%">
             </div>
             <div class="copyright">
                 &copy;2025 Vocademy
@@ -530,7 +542,11 @@
         </div>
     </footer>
 </body>
-<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.min.js" integrity="sha384-VQqxDN0EQCkWoxt/0vsQvZswzTHUVOImccYmSyhJTp7kGtPed0Qcx8rK9h9YEgx+" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous">
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.min.js"
+    integrity="sha384-VQqxDN0EQCkWoxt/0vsQvZswzTHUVOImccYmSyhJTp7kGtPed0Qcx8rK9h9YEgx+" crossorigin="anonymous">
+</script>
 
 </html>

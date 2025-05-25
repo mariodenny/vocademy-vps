@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\CourseDetail;
 use App\Models\User;
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -17,7 +18,9 @@ class DatabaseSeeder extends Seeder
             RoleSeeder::class,
             CategorySeeder::class,
             UserSeeder::class,
-            ProfileSeeder::class
+            ProfileSeeder::class,
+            CourseSeeder::class,
+            CourseDetailSeeder::class
         ]);
     }
 }

@@ -29,7 +29,7 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/course-view-chapter/{id}', [App\Http\Controllers\CourseController::class, 'viewChapter'])->name('view-chapter');
 
     Route::get('/blog', [App\Http\Controllers\BlogController::class, 'index'])->name('blog');
-    Route::get('/detail-blog', [App\Http\Controllers\BlogController::class, 'index'])->name('detail-blog');
+    Route::get('/detail-blog', [App\Http\Controllers\BlogController::class, 'indexDetail'])->name('detail-blog');
 });
 
 Route::get('/search-result', [App\Http\Controllers\HomeController::class, 'searchResult'])->name('search-result');

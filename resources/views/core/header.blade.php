@@ -22,6 +22,7 @@
             <!-- Category and Search -->
             <div class="d-flex flex-grow-1 mx-3 align-items-center">
                 <a href="#" class="me-4 text-dark fw-semibold text-decoration-none">Categories</a>
+                <a href="/blog" class="me-4 text-dark fw-semibold text-decoration-none">Our Blogs</a>
                 <form class="d-flex flex-grow-1" role="search" action="{{ route('search-result') }}" method="GET">
                     <div class="input-group">
                         <input type="text" name="query" class="form-control rounded-start-pill"
@@ -35,18 +36,19 @@
 
             <!-- Right Side: Teach, Wishlist, Notification, Profile -->
             <div class="d-flex align-items-center">
-                @if($user->profile && $user->profile->role_id == 2)
-                <a href="#" class="me-4 text-dark fw-semibold text-decoration-none">
-                    Teach on Vocademy
-                </a>
+                @if ($user->profile && $user->profile->role_id == 2)
+                    <a href="#" class="me-4 text-dark fw-semibold text-decoration-none">
+                        Teach on Vocademy
+                    </a>
                 @endif
 
                 <a href="#" class="me-3 text-dark"><i class="bi bi-heart fs-5"></i></a>
                 <a href="#" class="me-3 text-dark"><i class="bi bi-bell fs-5"></i></a>
                 @php
-                $initial = $user->profile && $user->profile->first_name
-                ? strtoupper(substr($user->profile->first_name, 0, 1))
-                : 'J';
+                    $initial =
+                        $user->profile && $user->profile->first_name
+                            ? strtoupper(substr($user->profile->first_name, 0, 1))
+                            : 'J';
                 @endphp
 
                 <a href="/edit-profile">

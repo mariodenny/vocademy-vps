@@ -13,13 +13,13 @@ class BlogController extends Controller
     public function index()
     {
         $user = Auth::user()->load('profile.role');
-        return view('blog.index', compact($user));
+        return view('blog.index', compact('user'));
     }
 
-    public function indexDetail($id)
+    public function indexDetail()
     {
         $user = Auth::user()->load('profile.role');
-        return view('blog.detail', compact($user));
+        return view('blog.detail', compact('user'));
     }
 
     /**

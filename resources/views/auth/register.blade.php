@@ -13,17 +13,16 @@
 
 <body>
     <div class="container-fluid p-0">
-        <div class="row g-0">
+        <div class="row g-0 h-100">
             <!-- Bagian Kiri - Logo dan Tagline -->
             <div class="col-md-6 d-flex flex-column justify-content-center align-items-center text-center p-5 bg-light">
-                <img src="{{ asset('images/vocademy.svg') }}" alt="Vocademy Logo" class="img-fluid mb-3"
-                    style="max-width: 350px;">
-                <p class="text-primary fw-bold fs-5">#TRANSFORMASIBERSAMAVOCADEMY</p>
+                <img src="{{ asset('images/registerlogo.png') }}" alt="Vocademy Logo" class="img mb-2">
             </div>
 
             <!-- Bagian Kanan - Form Registrasi -->
-            <div class="col-md-6 text-white d-flex flex-column justify-content-center p-5" style="background-color: #003366">
-                <div class="mx-auto" style="max-width: 450px;">
+            <div class="col-md-6 text-white d-flex flex-column justify-content-center p-5 min-vh-100"
+                style="background-color: #003366;">
+                <div class="mx-auto" style="max-width: 400px; width: 100%;">
                     <h1 class="text-center mb-2 fw-bold">Buat Akun</h1>
                     <p class="text-center mb-5">Masukan informasi berikut ini untuk memulai membuat akun Vocademy!</p>
 
@@ -37,8 +36,8 @@
                                 <span class="input-group-text bg-dark text-white border-end-0">
                                     <i class="bi bi-person"></i>
                                 </span>
-                                <input type="email" class="form-control bg-dark text-white" id="email"
-                                    name="email" placeholder="e.g : johndoe@email.com" required>
+                                <input type="email" class="form-control bg-dark text-white" id="email" name="email"
+                                    placeholder="e.g : johndoe@email.com" required>
                             </div>
                         </div>
 
@@ -82,32 +81,30 @@
                                 <span class="input-group-text bg-dark text-white border-end-0">
                                     <i class="bi bi-person"></i>
                                 </span>
-                                <input type="text" class="form-control bg-dark text-white" id="username"
-                                    name="username" placeholder="John Doe" required>
+                                <input type="text" class="form-control bg-dark text-white" id="username" name="username"
+                                    placeholder="John Doe" required>
                             </div>
                         </div>
 
                         <!-- Sign Up Button -->
                         <div class="d-grid mb-4">
-                            <button type="submit" class="btn btn-warning text-white fw-bold py-2 rounded-pill">Sign
-                                up</button>
+                            <button type="submit" class="btn btn-warning text-white fw-bold py-2 rounded-pill">
+                                Sign up
+                            </button>
                         </div>
 
                         <!-- Login and Help Links -->
                         <div class="text-center">
-                            <a href="/login" class="text-warning text-decoration-none">Already have
-                                account?</a>
+                            <a href="/login" class="text-warning text-decoration-none">Already have account?</a>
+                        </div>
+                        <div class="text-center">
+                            <a href="/dashboard" class="text-warning text-decoration-none">Have problem?</a>
                         </div>
                     </form>
-
-                    <div class="text-center">
-                        <a href="/dashboard" class="text-warning text-decoration-none">,Dashboard Login</a>
-                    </div>
                 </div>
             </div>
         </div>
     </div>
-
     @vite(['resources/js/app.js'])
 
     <script>
@@ -123,6 +120,7 @@
                 icon.classList.replace('bi-eye', 'bi-eye-slash');
             }
         }
+
     </script>
 </body>
 

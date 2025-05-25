@@ -156,10 +156,10 @@
                     </li>
                 </ul>
                 <div class="d-flex align-items-center">
-                    <a href="#" class="dark-mode-toggle me-3">
+                    {{-- <a href="#" class="dark-mode-toggle me-3">
                         <i class="fas fa-sun"></i>
                         <i class="fas fa-moon"></i>
-                    </a>
+                    </a> --}}
                     <a href="/login" class="login-btn">Masuk/Daftar</a>
                 </div>
             </div>
@@ -187,13 +187,18 @@
     </section>
 
     <!-- Info Section -->
-    <section class="info-section">
+    <section class="info-section" style="background-color: #002B50; padding: 80px 0;">
         <div class="container">
-            <h2 class="info-title">Ada Apa di <span style="color: #FF9933;">Vocademy</span> ?</h2>
+            <h2 class="info-title text-center text-white fw-bold">
+                Ada Apa di <span style="color: #FF9933;">Vocademy</span> ?
+            </h2>
 
             <div class="carousel-container mt-5">
-                <div class="carousel-content bg-light rounded-4 p-5 text-center mx-auto" style="max-width: 1000px;">
-                    <h3 class="text-center mb-4">Daftarkan Dirimu di Vocademy - Program telah dibuka</h3>
+                <div class="carousel-content"
+                    style="background-color: #D9D9D9; border-radius: 30px; padding: 50px; text-align: center; max-width: 1000px; margin: 0 auto;">
+                    <h1 class="text-center mb-4" style="color: #ffffff; font-weight: 600;">
+                        Daftarkan Dirimu di Vocademy - Program telah dibuka
+                    </h1>
 
                     <div class="d-flex justify-content-center flex-wrap gap-3 mb-5">
                         <button class="action-btn">Bootcamp Vokasi</button>
@@ -215,7 +220,6 @@
             </div>
         </div>
     </section>
-
     <!-- Teaching and Mentoring Section -->
     <section class="teaching-section py-5" style="background-color: #003366; color: white;">
         <div class="container text-center">
@@ -223,8 +227,8 @@
             <h2 class="display-4 fw-bold mb-5">TEACHING AND MENTORING</h2>
 
             <div class="mb-5">
-                <button class="btn btn-outline-warning rounded-pill px-4 py-2 fw-bold">
-                    What will you get<i class="fas fa-lightbulb ms-2"></i>?
+                <button class="btn btn-outline-warning rounded px-4 py-2 fw-bold">
+                    What will you get😁</i>?
                 </button>
             </div>
 
@@ -316,7 +320,7 @@
             </div>
 
             <div class="text-center mt-5">
-                <a href="#{{ route('register') }}"
+                <a href="{{ route('register') }}"
                     class="btn btn-warning btn-lg rounded-pill px-5 py-3 fw-bold text-white">Gabung Vocademy
                     Community</a>
             </div>
@@ -327,34 +331,35 @@
     <section class="features-section py-5" style="background-color: #003366; color: white;">
         <div class="container py-4">
             <div class="row">
-                <div class="col-md-5">
+                <div class="col-md-5 col-sm-12 mb-2">
                     <div class="d-flex flex-column gap-3">
                         <div class="feature-card bg-warning p-3 rounded">
-                            <h5 class="fw-bold">Vocation focused learning</h5>
-                            <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para
-                                mahasiswa/i vokasi</p>
+                            <h5 class="fw-bold">Vocation Focused Learning</h5>
+                            <p class="small mb-0">Kurikulum dirancang khusus untuk meningkatkan keterampilan praktis
+                                mahasiswa/i vokasi agar siap kerja.</p>
                         </div>
 
                         <div class="feature-card bg-warning p-3 rounded">
-                            <h5 class="fw-bold">Vocation focused learning</h5>
-                            <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para
-                                mahasiswa/i vokasi</p>
+                            <h5 class="fw-bold">Kelas Terupdate dan Relevan</h5>
+                            <p class="small mb-0">Materi pembelajaran selalu diperbarui sesuai tren industri dan
+                                kebutuhan dunia kerja.</p>
                         </div>
 
                         <div class="feature-card bg-warning p-3 rounded">
-                            <h5 class="fw-bold">Vocation focused learning</h5>
-                            <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para
-                                mahasiswa/i vokasi</p>
+                            <h5 class="fw-bold">Akses Mudah dan Fleksibel</h5>
+                            <p class="small mb-0">Belajar bisa di mana saja dan kapan saja lewat platform digital yang
+                                mudah diakses.</p>
                         </div>
 
                         <div class="feature-card bg-warning p-3 rounded">
-                            <h5 class="fw-bold">Vocation focused learning</h5>
-                            <p class="small mb-0">Pembelajaran difokuskan untuk meningkatkan skillmu nyata bagi para
-                                mahasiswa/i vokasi</p>
+                            <h5 class="fw-bold">Belajar Bareng Praktisi</h5>
+                            <p class="small mb-0">Dapatkan ilmu langsung dari para profesional yang sudah berpengalaman
+                                di bidangnya.</p>
                         </div>
                     </div>
+
                 </div>
-                <div class="col-md-7">
+                <div class="col-md-7 col-sm-12">
                     <div class="ratio ratio-16x9 bg-warning rounded">
                         <iframe src="https://www.youtube.com/embed/EQZSXFO-X8A?autoplay=1&mute=1&rel=0&modestbranding=1"
                             title="YouTube video" allow="autoplay; encrypted-media" allowfullscreen>
@@ -531,10 +536,11 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-4 bg-dark text-white" style="background-color:#003366 ">
+    <footer class="py-4 bg-white text-black" style="background-color:#003366 ">
         <div class="container d-flex justify-content-between align-items-center">
             <div class="footer-logo">
-                <img src="{{ asset('images/newlogovoc.png') }}" alt="Vocademy Logo" class="img-fluid" style="max-width: 30%">
+                <img src="{{ asset('images/newlogovoc.png') }}" alt="Vocademy Logo" class="img-fluid"
+                    style="max-width: 30%">
             </div>
             <div class="copyright">
                 &copy;2025 Vocademy

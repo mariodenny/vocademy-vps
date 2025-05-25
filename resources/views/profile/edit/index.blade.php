@@ -38,11 +38,12 @@
                                 </div>
                             </div>
                         </div>
-                       <h5 class="mb-4">{{ $user->profile->first_name . ' ' . $user->profile->last_name ?? 'John Doe' }}</h5>
+                        <h5 class="mb-4">
+                            {{ $user->profile->first_name . ' ' . $user->profile->last_name ?? 'John Doe' }}</h5>
                         <div class="list-group">
-                            <a href="#"
+                            <a href="/edit-profile"
                                 class="list-group-item list-group-item-action bg-warning text-white">Profile</a>
-                            <a href="#" class="list-group-item list-group-item-action bg-light">My Course</a>
+                            <a href="/my-course" class="list-group-item list-group-item-action bg-light">My Course</a>
                             <a href="#" class="list-group-item list-group-item-action bg-light">My Reviews</a>
                             <a href="#" class="list-group-item list-group-item-action bg-light">About me</a>
                             <a href="#" class="list-group-item list-group-item-action bg-light">Message</a>

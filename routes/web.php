@@ -16,6 +16,20 @@ Route::get('/mentor-page', [App\Http\Controllers\AuthController::class, 'mentor'
 Route::middleware(['auth'])->group(function () {
     Route::get('/dashboard', [App\Http\Controllers\HomeController::class, 'index'])->name('dashboard');
     Route::get('/edit-profile', [App\Http\Controllers\ProfileController::class, 'editView'])->name('edit-profile');
+
+    Route::get('/my-course', [App\Http\Controllers\ProfileController::class, 'courseView'])->name('my-course');
+    Route::get('/my-course/{id}', [App\Http\Controllers\ProfileController::class, 'courseDetailView'])->name('my-course-detail');
+    Route::post('/my-course/{id}', [App\Http\Controllers\ProfileController::class, 'updateCourseDetail'])->name('update-course-detail');
+    Route::delete('/my-course/{id}', [App\Http\Controllers\ProfileController::class, 'courseDelete'])->name('my-course-delete');
+
+    Route::get('/course-edit-chapter/{id}', [App\Http\Controllers\CourseController::class, 'editChapter'])->name('edit-chapter');
+    Route::post('/course-edit-chapter/{id}', [App\Http\Controllers\CourseController::class, 'updateChapter'])->name('update-chapter');
+    Route::post('/course-delete-chapter/{id}', [App\Http\Controllers\CourseController::class, 'deleteChapter'])->name('delete-chapter');
+    Route::post('/course-add-chapter', [App\Http\Controllers\CourseController::class, 'addChapter'])->name('add-chapter');
+    Route::get('/course-view-chapter/{id}', [App\Http\Controllers\CourseController::class, 'viewChapter'])->name('view-chapter');
+
+    Route::get('/blog', [App\Http\Controllers\BlogController::class, 'index'])->name('blog');
+    Route::get('/detail-blog', [App\Http\Controllers\BlogController::class, 'index'])->name('detail-blog');
 });
 
 Route::get('/search-result', [App\Http\Controllers\HomeController::class, 'searchResult'])->name('search-result');

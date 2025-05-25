@@ -2,6 +2,8 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Course;
+use App\Models\CourseDetail;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
@@ -12,13 +14,37 @@ class ProfileController extends Controller
     public function editView()
     {
         $user = Auth::user()->load('profile.role'); // eager load profile dan role
-        
+
         return view('profile.edit.index', compact('user'));
     }
 
     public function courseView()
     {
-        return view('profile.course.index');
+        $user = Auth::user()->load('profile.role');
+        return view('profile.course.index', compact('user'));
+    }
+
+    public function courseDetailView($id)
+    {
+        $user = Auth::user()->load('profile.role');
+        $courseDetail = CourseDetail::query()->with('course')->where('id', $id)->first();
+
+        return view('profile.course.detail', compact('user', 'courseDetail'));
+    }
+
+    public function courseEdit($id)
+    {
+        $user = Auth::user()->load('profile.role');
+        $courseDetail = Course::query()->where('id', $id)->first();
+
+        return view('profile.course.edit', compact('user', 'courseDetail'));
+    }
+
+    public function courseDelete($id)
+    {
+        $data = Course::query()->where('id', $id)->first();
+        $data->delete();
+        return redirect()->back()->with('success', 'Course berhasil dihapus');
     }
 
     public function reviewView()

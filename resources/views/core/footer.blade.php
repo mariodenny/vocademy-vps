@@ -11,7 +11,7 @@
 </head>
 
 <body>
-    <footer class="bg-dark text-light py-5">
+    <footer class="bg-dark text-light py-5 fixed-bottom">
         <div class="container">
             <div class="row g-4">
                 <!-- Vocademy Description -->

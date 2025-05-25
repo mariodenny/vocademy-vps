@@ -10,6 +10,7 @@ Route::get('/', function () {
 Route::get('/login', [App\Http\Controllers\AuthController::class, 'login'])->name('login');
 Route::post('/submit-login', [AuthController::class, 'loginAction'])->name('submit-login');
 Route::get('/register', [App\Http\Controllers\AuthController::class, 'register'])->name('register');
+Route::post('/submit-register', [AuthController::class, 'registerAction'])->name('submit-register');
 Route::get('/mentor-page', [App\Http\Controllers\AuthController::class, 'mentor'])->name('mentor-page');
 
 // TODO : Rubah jadi jika sudah login

@@ -26,7 +26,7 @@
                     <h1 class="text-center mb-2 fw-bold">Buat Akun</h1>
                     <p class="text-center mb-5">Masukan informasi berikut ini untuk memulai membuat akun Vocademy!</p>
 
-                    <form method="POST" action="/register">
+                    <form method="POST" action="{{ route('submit-register') }}">
                         @csrf
 
                         <!-- Email Field -->

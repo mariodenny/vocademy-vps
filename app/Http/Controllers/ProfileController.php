@@ -22,7 +22,7 @@ class ProfileController extends Controller
     {
         $user = Auth::user()->load('profile.role');
         $coursesWithDetails = Course::with('courseDetail', 'category')->get();
-        dd($coursesWithDetails);
+        // dd($coursesWithDetails);
 
         return view('profile.course.index', compact('user', 'coursesWithDetails'));
     }

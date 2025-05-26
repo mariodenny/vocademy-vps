@@ -19,4 +19,9 @@ class Profile extends Model
     {
         return $this->belongsTo(Role::class, 'role_id', 'id');
     }
+
+    public function courses()
+    {
+        return $this->hasMany(Course::class);
+    }
 }

@@ -335,8 +335,7 @@
                     <div class="d-flex flex-column gap-3">
                         <div class="feature-card bg-warning p-3 rounded">
                             <h5 class="fw-bold">Vocation Focused Learning</h5>
-                            <p class="small mb-0">Kurikulum dirancang khusus untuk meningkatkan keterampilan praktis
-                                mahasiswa/i vokasi agar siap kerja.</p>
+                            <p class="small mb-0">Kurikulum dirancang khusus untuk meningkatkan keterampilan pengguna vokasi agar siap kerja.</p>
                         </div>
 
                         <div class="feature-card bg-warning p-3 rounded">

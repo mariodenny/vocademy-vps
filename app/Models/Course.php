@@ -19,4 +19,9 @@ class Course extends Model
     {
         return $this->hasMany(CourseDetail::class);
     }
+
+    public function mentor()
+    {
+        return $this->belongsTo(Profile::class, 'mentor_id', 'id');
+    }
 }

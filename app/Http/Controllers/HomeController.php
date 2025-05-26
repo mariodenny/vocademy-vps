@@ -12,7 +12,7 @@ class HomeController extends Controller
     public function index()
     {
         $user = Auth::user()->load('profile.role'); // eager load profile dan role
-
+        // dd($user);
         return view('home.dashboard', compact('user'));
     }
 

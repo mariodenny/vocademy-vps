@@ -17,20 +17,28 @@
     <main>
         <div class="container py-5">
             <!-- Carousel/Slider Section -->
+            @php
+            $banners = [
+            'images/banner.png',
+            'images/banner2.png',
+            'images/banner3.png',
+            'images/banner4.png',
+            ];
+            @endphp
+
             <div class="position-relative mb-5">
                 <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
                     <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <div class="carousel-placeholder d-flex justify-content-center align-items-center">
-                                <img src="{{ asset('images/banner.png') }}" class="img-fluid" alt="Banner 1">
+                        @foreach ($banners as $index => $image)
+                        <div class="carousel-item {{ $index === 0 ? 'active' : '' }}">
+                            <div class="carousel-placeholder d-flex justify-content-center align-items-center"
+                                style="height: 400px; overflow: hidden;">
+                                <img src="{{ asset($image) }}" class="img-fluid w-100"
+                                    style="object-fit: cover; object-position: center; height: 100%;"
+                                    alt="Banner {{ $index + 1 }}">
                             </div>
                         </div>
-                        <!-- Tambahkan item carousel lainnya jika perlu -->
-                        <div class="carousel-item">
-                            <div class="carousel-placeholder d-flex justify-content-center align-items-center">
-                                <img src="{{ asset('images/banner2.png') }}" class="img-fluid" alt="Banner 2">
-                            </div>
-                        </div>
+                        @endforeach
                     </div>
 
                     <!-- Carousel Controls -->
@@ -48,19 +56,19 @@
                     </button>
                 </div>
             </div>
-
             <!-- Categories Section -->
             <div class="mb-5">
                 <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3 mb-3">
-                    @foreach (['Finance', 'Data Analyst', 'Science', 'Language', 'Artificial Intelligence'] as $category)
-                        <div class="col">
-                            <div class="card h-100 border-0">
-                                <div class="card-body category-card text-center p-3 rounded-pill">
-                                    <h6 class="fw-bold">{{ $category }}</h6>
-                                    <p class="text-muted small mb-0">Lebih dari 14.4k pembelajar</p>
-                                </div>
+                    @foreach (['Introduction analitical chemistry', 'Management business', 'Management financial',
+                    'Pengantar material karbon', 'Artificial Intelligence'] as $category)
+                    <div class="col">
+                        <div class="card h-100 border-0">
+                            <div class="card-body category-card text-center p-3 rounded-pill">
+                                <h6 class="fw-bold">{{ $category }}</h6>
+                                {{-- <p class="text-muted small mb-0">Lebih dari 14.4k pembelajar</p> --}}
                             </div>
                         </div>
+                    </div>
                     @endforeach
                 </div>
             </div>
@@ -73,68 +81,66 @@
                         All</a>
                 </div>
                 <div class="row row-cols-1 row-cols-md-4 g-4">
-                    @for ($i = 1; $i <= 4; $i++)
-                        <div class="col">
-                            <div class="card border-0">
-                                <div class="card-body card-placeholder"></div>
-                            </div>
+                    @for ($i = 1; $i <= 4; $i++) <div class="col">
+                        <div class="card border-0">
+                            <div class="card-body card-placeholder"></div>
                         </div>
-                    @endfor
                 </div>
+                @endfor
             </div>
+        </div>
 
-            <!-- Top Instructor Section -->
-            <div class="mb-5">
-                <div class="d-flex justify-content-between align-items-center mb-4">
-                    <h2 class="h4 mb-0">Top Instructor</h2>
-                    <a href="#" class="btn btn-warning rounded-pill px-3 fw-bold text-uppercase shadow-sm">See
-                        All</a>
-                </div>
-                <div class="row row-cols-1 row-cols-md-4 g-4">
-                    @for ($i = 1; $i <= 4; $i++)
-                        <div class="col">
-                            <div class="card border-0">
-                                <div class="card-body card-placeholder"></div>
-                            </div>
-                        </div>
-                    @endfor
-                </div>
+        <!-- Top Instructor Section -->
+        <div class="mb-5">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="h4 mb-0">Top Instructor</h2>
+                <a href="#" class="btn btn-warning rounded-pill px-3 fw-bold text-uppercase shadow-sm">See
+                    All</a>
             </div>
+            <div class="row row-cols-1 row-cols-md-4 g-4">
+                @for ($i = 1; $i <= 4; $i++) <div class="col">
+                    <div class="card border-0">
+                        <div class="card-body card-placeholder"></div>
+                    </div>
+            </div>
+            @endfor
+        </div>
+        </div>
 
-            <!-- Trusted By Section -->
-            <div class="text-center mb-5">
-                <p class="mb-4 h3">Trusted by over 100 companies and one hundred of learners around</p>
-                <div class="row align-items-center justify-content-center g-4">
-                    <div class="col-4 col-md-2">
-                        <img src="{{ asset('images/partners/wilmar.png') }}" alt="Wilmar" class="img-fluid"
-                            style="max-height: 100px;">
-                    </div>
-                    <div class="col-4 col-md-2">
-                        <img src="{{ asset('images/partners/bpom.png') }}" alt="BPOM" class="img-fluid"
-                            style="max-height: 100px;">
-                    </div>
-                    <div class="col-4 col-md-2">
-                        <img src="{{ asset('images/partners/mind_id.png') }}" alt="Mind ID" class="img-fluid"
-                            style="max-height: 100px;">
-                    </div>
-                    <div class="col-4 col-md-2">
-                        <img src="{{ asset('images/partners/unilever.png') }}" alt="Unilever" class="img-fluid"
-                            style="max-height: 100px;">
-                    </div>
-                    <div class="col-4 col-md-2">
-                        <img src="{{ asset('images/partners/pertamina.png') }}" alt="Pertamina" class="img-fluid"
-                            style="max-height: 200px;">
-                    </div>
-                    <div class="col-4 col-md-2">
-                        <img src="{{ asset('images/partners/ptpn.png') }}" alt="PTPN" class="img-fluid"
-                            style="max-height: 100px;">
-                    </div>
-                    {{-- <div class="col-4 col-md-2">
+        <!-- Trusted By Section -->
+        <div class="text-center mb-5">
+            <p class="mb-4 h3">Trusted by over 100 companies and one hundred of learners around</p>
+            <div class="row align-items-center justify-content-center g-4">
+                <div class="col-4 col-md-2">
+                    <img src="{{ asset('images/partners/wilmar.png') }}" alt="Wilmar" class="img-fluid"
+                        style="max-height: 100px;">
+                </div>
+                <div class="col-4 col-md-2">
+                    <img src="{{ asset('images/partners/bpom.png') }}" alt="BPOM" class="img-fluid"
+                        style="max-height: 100px;">
+                </div>
+                <div class="col-4 col-md-2">
+                    <img src="{{ asset('images/partners/mind_id.png') }}" alt="Mind ID" class="img-fluid"
+                        style="max-height: 100px;">
+                </div>
+                <div class="col-4 col-md-2">
+                    <img src="{{ asset('images/partners/unilever.png') }}" alt="Unilever" class="img-fluid"
+                        style="max-height: 100px;">
+                </div>
+                <div class="col-4 col-md-2">
+                    <img src="{{ asset('images/partners/pertamina.png') }}" alt="Pertamina" class="img-fluid"
+                        style="max-height: 200px;">
+                </div>
+                <div class="col-4 col-md-2">
+                    <img src="{{ asset('images/partners/ptpn.png') }}" alt="PTPN" class="img-fluid"
+                        style="max-height: 100px;">
+                </div>
+                {{-- <div class="col-4 col-md-2">
                         <img src="{{ asset('images/partners/chaeron.png') }}" alt="PTPN" class="img-fluid"
-                            style="max-height: 40px;">
-                    </div> --}}
-                </div>
-            </div>
+                style="max-height: 40px;">
+            </div> --}}
+        </div>
+        </div>
         </div>
 
         <!-- Testimonials Section -->

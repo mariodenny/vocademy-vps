@@ -514,7 +514,7 @@
                 </a>
             </div>
 
-            <div class="row justify-content-center mb-4">
+            {{-- <div class="row justify-content-center mb-4">
                 <div class="col-md-3 mb-3">
                     <div class="bg-light rounded" style="height: 80px;">
                         <!-- Partner logo placeholder -->
@@ -530,7 +530,7 @@
                         <!-- Partner logo placeholder -->
                     </div>
                 </div>
-            </div>
+            </div> --}}
         </div>
     </section>
 

@@ -16,9 +16,9 @@
     <!-- Hero Section -->
     <div class="row mb-5">
         <div class="col-12">
-            <div class="bg-gradient bg-primary text-white p-5 rounded-3 text-center">
+            <div class="bg-gradient text-white p-5 rounded-3 text-center" style="background-color: #F88D19">
                 <h1 class="display-4 fw-bold mb-3">
-                    <i class="fas fa-book-open me-3"></i>EduBlog
+                    <i class="fas fa-book-open me-3"></i>VocaBlog
                 </h1>
                 <p class="lead">Platform terpercaya untuk informasi pendidikan, beasiswa, dan tips sukses studi</p>
             </div>

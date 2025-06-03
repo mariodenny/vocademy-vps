@@ -31,15 +31,14 @@ Route::middleware(['auth'])->group(function () {
 
     Route::get('/blog', [App\Http\Controllers\BlogController::class, 'index'])->name('blog');
     Route::get('/detail-blog', [App\Http\Controllers\BlogController::class, 'indexDetail'])->name('detail-blog');
+    Route::get('/search-result', [App\Http\Controllers\HomeController::class, 'searchResult'])->name('search-result');
+    Route::get('/course-detail', [App\Http\Controllers\HomeController::class, 'courseDetail'])->name('course-detail');
+    Route::get('/course-profile', [App\Http\Controllers\ProfileController::class, 'courseView'])->name('course-profile');
+    Route::get('/review-profile', [App\Http\Controllers\ProfileController::class, 'reviewView'])->name('review-profile');
+    Route::get('/about-profile', [App\Http\Controllers\ProfileController::class, 'aboutView'])->name('about-profile');
+    Route::get('/message-profile', [App\Http\Controllers\ProfileController::class, 'messageView'])->name('message-profile');
+
+    Route::get('/shopping-cart', [App\Http\Controllers\HomeController::class, 'shoppingCart'])->name('shopping-cart');
+    Route::get('/checkout', [App\Http\Controllers\HomeController::class, 'checkout'])->name('checkout');
+    Route::get('/buyed-course', [App\Http\Controllers\HomeController::class, 'buyedCourse'])->name('buyed-course');
 });
-
-Route::get('/search-result', [App\Http\Controllers\HomeController::class, 'searchResult'])->name('search-result');
-Route::get('/course-detail', [App\Http\Controllers\HomeController::class, 'courseDetail'])->name('course-detail');
-Route::get('/course-profile', [App\Http\Controllers\ProfileController::class, 'courseView'])->name('course-profile');
-Route::get('/review-profile', [App\Http\Controllers\ProfileController::class, 'reviewView'])->name('review-profile');
-Route::get('/about-profile', [App\Http\Controllers\ProfileController::class, 'aboutView'])->name('about-profile');
-Route::get('/message-profile', [App\Http\Controllers\ProfileController::class, 'messageView'])->name('message-profile');
-
-Route::get('/shopping-cart', [App\Http\Controllers\HomeController::class, 'shoppingCart'])->name('shopping-cart');
-Route::get('/checkout', [App\Http\Controllers\HomeController::class, 'checkout'])->name('checkout');
-Route::get('/buyed-course', [App\Http\Controllers\HomeController::class, 'buyedCourse'])->name('buyed-course');

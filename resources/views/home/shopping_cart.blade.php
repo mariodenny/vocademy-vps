@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+    <title>Shopping Cart</title>
 </head>
 
 <body>
@@ -21,19 +21,26 @@
                 <div class="col-md-8">
                     <div class="d-flex border p-3 mb-4">
                         <div class="me-3">
-                            <div class="bg-secondary" style="width: 100px; height: 80px;"></div>
+                            @if ($course->thumbnail_url)
+                                <img src="{{ $course->thumbnail_url }}" alt="{{ $course->title }}" style="width: 100px; height: 80px; object-fit: cover;">
+                            @else
+                                <div class="bg-secondary" style="width: 100px; height: 80px;"></div>
+                            @endif
                         </div>
                         <div>
-                            <h5><strong>Laravel Development</strong></h5>
-                            <small class="text-muted">by Denny Mario Teguh</small>
+                            <h5><strong>{{ $course->title }}</strong></h5>
+                            <small class="text-muted">by {{ $course->instructor }}</small>
                             <div class="text-warning my-1">
-                                ★★★★☆ <span class="text-muted">(2000 Ratings)</span>
+                                {!! str_repeat('★', $course->rating) !!}{!! str_repeat('☆', 5 - $course->rating) !!}
+                                <span class="text-muted">({{ $course->reviews }} Ratings)</span>
                             </div>
-                            <small class="text-muted">48 Hours, 500 Lecture, Beginner</small>
+                            <small class="text-muted">
+                                {{ $course->duration }} Hours, {{ $course->lectures }} Lectures, {{ $course->level }}
+                            </small>
                         </div>
                         <div class="ms-auto text-end">
                             <button class="btn btn-sm btn-outline-danger mb-2">🗑 Remove</button>
-                            <div><strong>$69.99</strong></div>
+                            <div><strong>${{ number_format($course->price, 2) }}</strong></div>
                         </div>
                     </div>
                 </div>
@@ -45,20 +52,9 @@
                         <ul class="list-unstyled">
                             <li class="d-flex justify-content-between">
                                 <span>Price</span>
-                                <span>$69.99</span>
+                                <span>Rp{{ number_format($course->price, 2) }}</span>
                             </li>
-                            <li class="d-flex justify-content-between">
-                                <span>Discount</span>
-                                <span class="text-danger">- $20.00</span>
-                            </li>
-                            <li class="d-flex justify-content-between">
-                                <span>Tax</span>
-                                <span>$10.00</span>
-                            </li>
-                            <li class="d-flex justify-content-between fw-bold border-top pt-2 mt-2">
-                                <span>Total</span>
-                                <span>$59.99</span>
-                            </li>
+                        
                         </ul>
                     </div>
                     <button class="btn btn-primary w-100 mb-3">Proceed To Checkout</button>
@@ -67,16 +63,18 @@
                         <input type="text" class="form-control" placeholder="Enter Coupon">
                         <button class="btn btn-warning text-white">Apply</button>
                     </div>
-                    <div class="bg-light border px-2 py-1 small text-muted rounded">
-                        DENNYTAMVANG.PEMBERANI2025 <span class="text-danger">×</span><br>
-                        <small>Instructor Coupon</small>
-                    </div>
+                    @if (!empty($course->coupon))
+                        <div class="bg-light border px-2 py-1 small text-muted rounded">
+                            {{ strtoupper($course->coupon) }} <span class="text-danger">×</span><br>
+                            <small>Instructor Coupon</small>
+                        </div>
+                    @endif
                 </div>
             </div>
         </div>
     </main>
 
-    <footer>
+    <footer class="fixed-bottom">
         @include('core.footer')
     </footer>
 </body>

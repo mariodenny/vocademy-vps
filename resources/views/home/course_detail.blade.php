@@ -18,8 +18,8 @@
             <div class="row">
                 <!-- Course Info Section -->
                 <div class="col-lg-8 bg-light p-4 rounded">
-                    <h1 class="fw-bold">Laravel Development</h1>
-                    <p class="mb-1">Belajar Framework Laravel Sampai Mahir</p>
+                    <h1 class="fw-bold">{{ $course->title }}</h1>
+                    <p class="mb-1">{{ $course->description }}</p>
 
                     <!-- Rating Stars -->
                     <div class="mb-2">
@@ -33,14 +33,14 @@
                         <small class="ms-1">(200 Ratings)</small>
                     </div>
 
-                    <p class="mb-1">Created by Denny Mario Teguh</p>
-                    <p class="mb-1">48 Hours, 500 Lecture, Beginner</p>
+                    <p class="mb-1">Created by {{ $user->username }}</p>
+                    <p class="mb-1">48 Hours, 500 Lecture, {{ strtoupper($course->level) }}</p>
                     <p><i class="fas fa-globe me-1"></i> Indonesian</p>
 
                     <!-- Course Description -->
                     <div class="mt-4">
                         <h4 class="fw-bold">Course Description</h4>
-                        <p>Lorem ipsum</p>
+                        <p>{{ $course->description }}</p>
                     </div>
 
                     <!-- Course Content -->
@@ -237,12 +237,15 @@
                         <!-- User Reviews -->
                         <div class="mt-4 border-top pt-3">
                             <div class="row">
-                                @for ($i = 0; $i < 6; $i++)
+                                @for ($i = 0; $i < 1; $i++)
                                     <div class="col-md-4 mb-4">
                                         <div class="d-flex">
                                             <div class="me-2">
-                                                <img src="https://via.placeholder.com/50" class="rounded-circle"
-                                                    alt="User">
+                                                <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dXNlcnxlbnwwfHwwfHx8MA%3D%3D" 
+                                                class="rounded-circle" 
+                                                alt="User" 
+                                                style="width: 50px; height: 50px; object-fit: cover;">
+                                           
                                             </div>
                                             <div>
                                                 <p class="mb-0 fw-bold">Jonathan. G</p>
@@ -268,10 +271,10 @@
                     <div class="card shadow-sm sticky-top">
                         <div class="card-body">
                             <div class="text-center mb-3">
-                                <img src="https://via.placeholder.com/320x240" class="img-fluid mb-3"
+                                <img src="{{ $course->thumbnail_url }}" class="img-fluid mb-3"
                                     alt="Course Preview">
                             </div>
-                            <h2 class="fw-bold mb-4">$69.99</h2>
+                            <h2 class="fw-bold mb-4">Rp{{ $course->price }},-</h2>
                             <button class="btn btn-primary w-100 mb-2">Add To Cart</button>
                             <button class="btn btn-outline-secondary w-100">Buy Now</button>
                         </div>

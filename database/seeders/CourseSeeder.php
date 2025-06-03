@@ -22,7 +22,7 @@ class CourseSeeder extends Seeder
                 'title' => 'Laravel from beginner to master',
                 'description' => 'Learn Laravel in a precious way. This course will help you understand Laravel faster.',
                 'price' => 2000000,
-                'thumbnail_url' => 'https://via.placeholder.com/150x100.png?text=Laravel',
+                'thumbnail_url' => 'https://www.angon.co.id/wp-content/uploads/2023/10/1686539179-2048x1024.png',
                 'level' => 'beginner',
                 'mentor_id' => 1,
                 'created_at' => $now,

@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Course;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
@@ -11,8 +12,7 @@ class HomeController extends Controller
 
     public function index()
     {
-        $user = Auth::user()->load('profile.role'); // eager load profile dan role
-        // dd($user);
+        $user = Auth::user();
         return view('home.dashboard', compact('user'));
     }
 
@@ -21,7 +21,6 @@ class HomeController extends Controller
     {
         $query = $request->input('query');
 
-        // For now, just pass the search query to the view
         return view('home.search', [
             'query' => $query
         ]);
@@ -30,22 +29,32 @@ class HomeController extends Controller
     public function courseDetail(Request $request)
     {
         $query = $request->input('query');
+        $user = Auth::user();
+        $course = Course::with('courseDetail', 'category')->where('id', 1)->first();
 
-        return view('home.course_detail');
+        return view('home.course_detail', compact('user', 'course'));
     }
 
     public function shoppingCart()
     {
-        return view('home.shopping_cart');
+        $user = Auth::user();
+        $course = Course::with('courseDetail', 'category')->where('id', 1)->first();
+
+
+        return view('home.shopping_cart', compact('user', 'course'));
     }
 
     public function checkout()
     {
-        return view('home.checkout');
+        $user = Auth::user();
+
+        return view('home.checkout', compact('user'));
     }
 
     public function buyedCourse()
     {
-        return view('home.buyed_course');
+        $user = Auth::user();
+
+        return view('home.buyed_course', compact('user'));
     }
 }

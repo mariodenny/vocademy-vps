@@ -7,6 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Vocademy.id</title>
     {{-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"> --}}
+    
     @vite(['resources/js/app.js'])
 </head>
 
@@ -36,7 +37,7 @@
 
             <!-- Right Side: Teach, Wishlist, Notification, Profile -->
             <div class="d-flex align-items-center">
-                @if ($user->profile && $user->profile->role_id == 2)
+                @if ($user?->profile && $user?->profile->role_id == 2)
                     <a href="#" class="me-4 text-dark fw-semibold text-decoration-none">
                         Teach on Vocademy
                     </a>

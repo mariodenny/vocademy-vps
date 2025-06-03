@@ -1,12 +1,14 @@
-                                                                                                   
-// Fonts
+// Fonts dari CDN (opsional, bisa pindah ke layout Blade juga)
 @import url('https://fonts.bunny.net/css?family=Nunito');
 
-// Variables
+// Variables (kustommu)
 @import 'variables';
 
-// Bootstrap
+// Bootstrap (pakai versi SCSS)
 @import 'bootstrap/scss/bootstrap';
+
+// Bootstrap Icons (kalau pakai)
 @import 'bootstrap-icons/font/bootstrap-icons';
 
-                                                
+// Font Awesome
+@import '@fortawesome/fontawesome-free/css/all.min.css';

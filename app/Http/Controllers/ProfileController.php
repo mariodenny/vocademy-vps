@@ -67,7 +67,8 @@ class ProfileController extends Controller
 
     public function profile()
     {
-        $user = Auth::user()->with('profile');
-        dd($user);
+        $user = Auth::user();
+
+        return view('profile.about.index');
     }
 }
